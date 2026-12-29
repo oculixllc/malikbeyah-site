@@ -1,0 +1,47 @@
+MALIK BEYAH
+Google Cloud Professional Cloud Architect | GCP | Terraform | Kubernetes | Observability | GenAI on Vertex AI
+Atlanta, GA (Remote) | malikbeyah@gmail.com | +1 470-666-4343 | linkedin.com/in/mb360 | oculix.io | oculix.io/experts | github.com/oculixllc/chainledger-core
+Product pages: oculix.io/docs/docpatch | oculix.io/docs/propdesc | oculix.io/docs/nodecache | oculix.io/docs/chainledger
+Product sites and blogs: nodecache.dev | chainledgerai.io | docpatch.dev | propdescai.io
+
+SUMMARY
+- Google Cloud Professional Cloud Architect specializing in cloud architecture, observability, performance engineering, and FinOps.
+- Led the migration of an enterprise DevTest platform to GKE and Cloud Run ($230K license and resource cost reduction); architected Grafana/Prometheus observability for 20 teams and 50 applications; delivered a further $370K resource cost reduction through upgrade automation.
+- Founder of Oculix LLC: architect and operator of a 4-product AI-native SaaS platform on GCP with a fail-closed GenAI pipeline on Vertex AI/Gemini; Claude Code is the primary development tool under direct architectural control.
+
+CORE SKILLS
+Cloud & Architecture: GCP, GKE, Kubernetes, Cloud Run, Compute Engine, VPC, IAM, Workload Identity Federation, Firestore, Cloud SQL, BigQuery, Cloud Governance, FinOps, Capacity Planning, Azure
+IaC & CI/CD: Terraform, Docker, GitHub Actions, Jenkins Blue Ocean, Cloud Build, Artifact Registry, Keyless CI/CD, Release Automation
+Observability: Prometheus, Grafana, Cloud Monitoring/Logging/Trace, Splunk, AppDynamics, Golden Signals, SLA/SLO, Incident Response, Root Cause Analysis
+GenAI: Vertex AI, Gemini, Claude Code, Claim Verification, LLM Guardrails, Budget Enforcement, Fail-Closed Design, LLM Evaluation
+Performance & Data: LoadRunner / Performance Center, NeoLoad, Dynatrace, JVM and SQL Tuning, NFRs, SQL Server, PostgreSQL, MySQL, Node.js, Python (intermediate)
+
+EXPERIENCE
+Founder & Architect | Oculix LLC (oculix.io) | Atlanta, GA | 03/2026 - Present
+- Architected and built a 4-product AI-native SaaS platform on GCP end-to-end from shared, reusable components; Claude Code is the primary development tool under my own architectural direction.
+- Designed a production GenAI pipeline on Vertex AI/Gemini with deterministic and model-based claim verification, bounded retries, and a fail-closed design that blocks unverified claims from publishing.
+- Own Terraform IaC, keyless CI/CD, and Cloud Monitoring alerting as shared components across all four products; sole incident responder, resolving production incidents same day.
+
+Senior AI Data & Domain Specialist (Contract) | Mercor | Remote | 09/2026 - Present
+- Authored expert-level prompts, ground-truth solutions, and rubrics to benchmark LLMs on accuracy, reasoning depth, and instruction adherence; audited outputs for edge cases and hallucinations under strict data privacy requirements.
+
+Senior Software Engineer, Platform & Performance Engineering | The Home Depot | Atlanta, GA | 08/2015 - 03/2026
+- Led migration planning for DevTest from on-premises to GCP (GKE, Cloud Run) and took ownership of the GKE cluster post-migration; implemented namespace-based tenant isolation for capacity management and security, reducing license and resource cost by $230K.
+- Architected centralized single-pane-of-glass observability (Grafana, Prometheus) for leadership: 20 teams and 50 applications at launch, with a path to enterprise scope.
+- Cut NeoLoad upgrade effort from 3-5 months and 5-8 resources to 30 days with 1 onsite and 1 offshore resource (as needed), reducing resource cost by $370K: app-store self-service for client upgrades and automated upgrades across 200 VMs.
+- Co-owned, with the staff engineer, the DevTest and NeoLoad platforms and their availability, plus LoadRunner support; used by enterprise teams to verify software for all corporate stores and hd.com.
+- Co-led platform services for performance tooling: 200 VMware load generators, IAM/LDAP access governance, firewall change requests, storage, and database driver upgrades.
+- Root cause analysis on Java, SQL Server, and mainframe workloads; tuned JVM heap/GC, thread pools, and SQL indexes using LoadRunner, AppDynamics, Dynatrace, and SiteScope.
+
+Delivery Manager, Performance Engineering | Capgemini | Atlanta, GA | 03/2014 - 08/2015
+- Led a 15-person onshore/offshore team delivering performance testing, engineering, and tuning for APIs, web services, and UI for clients including T-Mobile and Office Depot, in 2-week sprints.
+- Presented to client leadership; met SOW deliverables; built a LoadRunner SAP recorder for the Toronto Department of Education.
+
+Performance Architect | BHP Billiton / K2 Partnering Solutions | Singapore | 04/2013 - 11/2013
+- Architected the performance engineering approach for a ServiceNow implementation (plan, test cases, NFRs, toolset), achieving a performance-readiness "Go"; defined strategy and tooling for an SAP implementation.
+- Led a tool evaluation selecting Performance Center (LoadRunner) as the long-term platform: $1.2M in license cost reductions.
+
+Earlier experience (pre-2013): Performance Engineering Lead (contract), The Home Depot, 2010-2012 - e-Receipt POS rollout to 2,200+ stores across the US, Puerto Rico, Canada, and Mexico. QA and performance engineering at IBM (IRS e-file national infrastructure), AT&T (nationwide billing and number-portability modernization), Coca-Cola (led QA for an enterprise data-warehousing initiative), Amdocs, and ADP.
+
+CERTIFICATIONS: Google Cloud Professional Cloud Architect | Google Cloud Generative AI Leader | Google Cloud Digital Leader | ITIL v3
+EDUCATION: B.S., Business Administration (Economics), Southern Connecticut State University

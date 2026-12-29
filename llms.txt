@@ -1,0 +1,35 @@
+# Malik Beyah
+
+> Google Cloud Professional Cloud Architect in Atlanta, GA (remote). Performance and observability engineering through cloud architecture; founder of Oculix LLC, a 4-product AI-native SaaS platform on GCP. Open to remote cloud, platform, observability and architecture roles.
+
+Location and availability: Atlanta, GA, USA; remote (open worldwide); open to full-time, contract and fractional work; relocation considered by country; roles outside the US require visa sponsorship. International experience: on-site in Singapore (BHP Billiton), onshore/offshore teams (Capgemini, The Home Depot).
+
+Key facts (all sourced from the resume at /resume.txt):
+- Certifications: Google Cloud Professional Cloud Architect, Generative AI Leader, Digital Leader; ITIL v3.
+- Migrated the DevTest platform to GKE and Cloud Run, a $230K license and resource cost reduction.
+- Architected Grafana/Prometheus observability for 20 teams and 50 applications at The Home Depot.
+- Cut NeoLoad upgrade effort from 3-5 months to 30 days, reducing resource cost by $370K.
+- Led a tool evaluation at BHP Billiton producing $1.2M in license cost reductions.
+- Designed a fail-closed GenAI pipeline on Vertex AI/Gemini with claim verification.
+
+Applied AI engineering portfolio:
+- Production fail-closed Vertex AI/Gemini content pipelines live across oculix.io, docpatch.dev, propdescai.io.
+- RAG and embeddings retrieval over public trade compliance corpora with groundedness benchmarks.
+- Agentic systems with Model Context Protocol (MCP), tool governance, and distributed tracing.
+- Production GCP platform managed via Terraform, keyless CI/CD (Workload Identity Federation), and Cloud Monitoring.
+
+## Pages
+- [Resume website](https://YOURDOMAIN.com/): full resume with structured data
+- [Plain-text resume](https://YOURDOMAIN.com/resume.txt): machine-readable, ATS-friendly
+
+## Links
+- [Oculix LLC](https://oculix.io): company and products
+- [Oculix Experts](https://oculix.io/experts): troubleshooting articles on Cloud Run, Stripe webhooks and Cloudflare from Oculix production incidents
+- Selected articles: https://oculix.io/experts/blog/cloud-run-min-instances-cost-for-low-traffic-why-idle-services-inflate-bills-rwCa9m/ ; https://oculix.io/experts/blog/a-cloud-run-pre-deploy-checklist-to-prevent-silently-dropped-secrets-BFi4fV/ ; https://oculix.io/experts/blog/stripe-webhook-signature-verification-failed-check-your-middleware-order-ARAY6P/ ; https://oculix.io/experts/blog/cloudflare-access-blocking-endpoint-despite-correct-policy-check-application-pat-uPuQSr/
+- Product pages: https://oculix.io/docs/docpatch/ , https://oculix.io/docs/propdesc/ , https://oculix.io/docs/nodecache/ , https://oculix.io/docs/chainledger/
+- [NodeCache EVM](https://nodecache.dev): caches repeated read-only Ethereum JSON-RPC calls
+- [ChainLedgerAI](https://chainledgerai.io): summarizes on-chain address activity (volume and frequency metrics; not a risk or AML tool)
+- [DocPatch](https://docpatch.dev): converts Markdown docs to Docusaurus, MkDocs or GitBook
+- [PropDesc-AI](https://propdescai.io): generates property descriptions with a rules-based fair-housing language screen (in active development)
+- [chainledger-core on GitHub](https://github.com/oculixllc/chainledger-core): MIT-licensed Python library for neutral, read-only on-chain data over public BigQuery datasets, with query cost caps
+- [LinkedIn](https://www.linkedin.com/in/mb360): work history
