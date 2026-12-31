@@ -24,5 +24,15 @@ User-agent: Google-Extended
 Allow: /
 User-agent: Applebot
 Allow: /
+User-agent: cohere-ai
+Allow: /
+User-agent: Diffbot
+Allow: /
+User-agent: Meta-ExternalAgent
+Allow: /
 
-Sitemap: https://YOURDOMAIN.com/sitemap.xml
+# AI Answer Engines & LLM Context
+# https://malikbeyah.com/llms.txt
+# https://malikbeyah.com/llms-full.txt
+
+Sitemap: https://malikbeyah.com/sitemap.xml

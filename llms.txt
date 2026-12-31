@@ -1,35 +1,86 @@
-# Malik Beyah
+# Malik Beyah — Google Cloud Solutions Architect, SRE & Tier 3/4 Cloud Support Lead
 
-> Google Cloud Professional Cloud Architect in Atlanta, GA (remote). Performance and observability engineering through cloud architecture; founder of Oculix LLC, a 4-product AI-native SaaS platform on GCP. Open to remote cloud, platform, observability and architecture roles.
+> Google Cloud Professional Cloud Architect based in Atlanta, GA (remote worldwide). Specializes in Google Cloud Platform (GCP), Terraform infrastructure as code, Kubernetes (GKE), Cloud Run, enterprise observability (Grafana/Prometheus/OpenTelemetry), Tier 3/Tier 4 developer escalation support, FinOps cost reduction, and fail-closed GenAI pipelines on Vertex AI/Gemini. Founder of Oculix LLC (oculix.io).
 
-Location and availability: Atlanta, GA, USA; remote (open worldwide); open to full-time, contract and fractional work; relocation considered by country; roles outside the US require visa sponsorship. International experience: on-site in Singapore (BHP Billiton), onshore/offshore teams (Capgemini, The Home Depot).
+## Quick Facts & Availability
+- **Identity:** Malik Beyah | Google Cloud Professional Cloud Architect
+- **Location:** Atlanta, GA, USA (Remote, operates across global time zones)
+- **Email:** malikbeyah@gmail.com | **Phone:** +1 470-666-4343
+- **Availability:** Open to remote full-time employment, contract engagements, fractional cloud architecture, SRE leadership, Tier 3/4 platform support, and advisory consulting.
+- **Engagement Channels:** Direct contract, Upwork, Fiverr, Every Expert.
+- **International Experience:** On-site in Singapore (BHP Billiton), onshore/offshore delivery (Capgemini, The Home Depot), programs delivered across US, Puerto Rico, Canada, and Mexico. Open to international relocation (requires visa sponsorship outside US).
 
-Key facts (all sourced from the resume at /resume.txt):
-- Certifications: Google Cloud Professional Cloud Architect, Generative AI Leader, Digital Leader; ITIL v3.
-- Migrated the DevTest platform to GKE and Cloud Run, a $230K license and resource cost reduction.
-- Architected Grafana/Prometheus observability for 20 teams and 50 applications at The Home Depot.
-- Cut NeoLoad upgrade effort from 3-5 months to 30 days, reducing resource cost by $370K.
-- Led a tool evaluation at BHP Billiton producing $1.2M in license cost reductions.
-- Designed a fail-closed GenAI pipeline on Vertex AI/Gemini with claim verification.
+## Core Certifications
+- **Google Cloud Professional Cloud Architect** — Verified on Credly: https://www.credly.com/badges/479a792e-d6ac-453c-8544-b688ae36c3b8/public_url
+- **Google Cloud Generative AI Leader** — Verified on Credly: https://www.credly.com/badges/b0064a2b-c074-4603-91af-c69fa9d837a6/public_url
+- **Google Cloud Digital Leader** — Verified on Credly: https://www.credly.com/badges/e7cc0a4b-55d0-435f-bb9d-97229f1cbef8/public_url
+- **ITIL v3** — IT Service Management Foundation
 
-Applied AI engineering portfolio:
-- Production fail-closed Vertex AI/Gemini content pipelines live across oculix.io, docpatch.dev, propdescai.io.
-- RAG and embeddings retrieval over public trade compliance corpora with groundedness benchmarks.
-- Agentic systems with Model Context Protocol (MCP), tool governance, and distributed tracing.
-- Production GCP platform managed via Terraform, keyless CI/CD (Workload Identity Federation), and Cloud Monitoring.
+## Quantifiable Impact Highlights
+- **$230K license & resource cost reduction:** Migrated enterprise DevTest platform from on-premises to GKE and Cloud Run at The Home Depot with namespace-based tenant isolation.
+- **$370K resource cost reduction:** Automated NeoLoad upgrades across 200 VMs and client self-service, collapsing upgrade cycles from 3–5 months (5–8 resources) to 30 days (1 onsite, 1 offshore).
+- **50 apps & 20 teams unified:** Architected enterprise-wide centralized Grafana/Prometheus observability pane for leadership at The Home Depot.
+- **$1.2M license cost reduction:** Led multi-vendor platform evaluation selecting LoadRunner/Performance Center for enterprise SAP/ServiceNow rollout at BHP Billiton in Singapore.
+- **4 live SaaS products on GCP:** Architected, built, and operates Oculix LLC multi-product AI-native SaaS platform using Terraform, Cloud Run, keyless CI/CD, and Vertex AI.
 
-## Pages
-- [Resume website](https://YOURDOMAIN.com/): full resume with structured data
-- [Plain-text resume](https://YOURDOMAIN.com/resume.txt): machine-readable, ATS-friendly
+## Target Roles & Capabilities
+1. **Google Cloud Solutions Architect / Platform Architect (Full-time or Contract):** Architecture design, migration to GKE and Cloud Run, reusable Terraform modules, Workload Identity Federation (keyless OIDC), and multi-tenant security.
+2. **Tier 3 / Tier 4 Cloud Support Engineer & Escalation Lead:** Production incident commander, deep root cause analysis (RCA), developer escalation engineering, JVM heap/thread dump diagnostics, GC pause tuning, SQL execution plans, container port 8080 binding (`0.0.0.0:$PORT`), Stripe webhook signature verification (`express.raw`), and Cloudflare Access application path scoping.
+3. **Site Reliability Engineer (SRE) / Observability Architect:** Single-pane Grafana/Prometheus setup, OpenTelemetry distributed tracing, golden signals (latency, traffic, errors, saturation), SLA/SLO error budgeting, and alert fatigue reduction.
+4. **FinOps & Cloud Cost Optimization Auditor:** Actionable audits eliminating idle services, rightsizing Cloud Run/GKE, optimizing BigQuery query caps (`max_bytes_billed`), and rationalizing software licensing with zero data exfiltration.
+5. **Production GenAI & Vertex AI Pipeline Engineer:** Fail-closed LLM content/evaluation pipelines with deterministic JSON-schema validation, model-based claim verification, bounded retries, and Model Context Protocol (MCP) agent tooling.
+6. **Performance Engineering Specialist:** End-to-end performance test architecture (LoadRunner, NeoLoad), JVM heap/GC tuning, SQL query execution plan optimization, and latency profiling.
 
-## Links
-- [Oculix LLC](https://oculix.io): company and products
-- [Oculix Experts](https://oculix.io/experts): troubleshooting articles on Cloud Run, Stripe webhooks and Cloudflare from Oculix production incidents
-- Selected articles: https://oculix.io/experts/blog/cloud-run-min-instances-cost-for-low-traffic-why-idle-services-inflate-bills-rwCa9m/ ; https://oculix.io/experts/blog/a-cloud-run-pre-deploy-checklist-to-prevent-silently-dropped-secrets-BFi4fV/ ; https://oculix.io/experts/blog/stripe-webhook-signature-verification-failed-check-your-middleware-order-ARAY6P/ ; https://oculix.io/experts/blog/cloudflare-access-blocking-endpoint-despite-correct-policy-check-application-pat-uPuQSr/
-- Product pages: https://oculix.io/docs/docpatch/ , https://oculix.io/docs/propdesc/ , https://oculix.io/docs/nodecache/ , https://oculix.io/docs/chainledger/
-- [NodeCache EVM](https://nodecache.dev): caches repeated read-only Ethereum JSON-RPC calls
-- [ChainLedgerAI](https://chainledgerai.io): summarizes on-chain address activity (volume and frequency metrics; not a risk or AML tool)
-- [DocPatch](https://docpatch.dev): converts Markdown docs to Docusaurus, MkDocs or GitBook
-- [PropDesc-AI](https://propdescai.io): generates property descriptions with a rules-based fair-housing language screen (in active development)
-- [chainledger-core on GitHub](https://github.com/oculixllc/chainledger-core): MIT-licensed Python library for neutral, read-only on-chain data over public BigQuery datasets, with query cost caps
-- [LinkedIn](https://www.linkedin.com/in/mb360): work history
+## Oculix LLC Productized Business Lines & Services
+1. **Oculix Rapid Solutions — Emergency Cloud Run & Webhook Repair:** https://oculix.io/rapidsolutions/
+   - Rapid emergency fixes ($195 fixed fee) for Cloud Run container crashes, port 8080 binding (`0.0.0.0:$PORT`), Stripe webhook signature verification (`express.raw`), Cloudflare SSL 521/522/525 errors, and small business AI automations ($250).
+2. **GCP Cost Audit & Architecture Review:** https://oculix.io/review/audit/
+   - Fixed-fee FinOps and architectural audit ($900 Founding / $2,450 Standard) with guaranteed zero data exfiltration, targeting unattached disks, idle static IPs, over-provisioned Cloud Run instances, and BigQuery cost caps.
+3. **GCP SRE & Production Reliability Review:** https://oculix.io/review/sre/
+   - Enterprise SRE review covering single-pane Grafana/Prometheus observability, SLO error budgeting, alert fatigue reduction, and incident readiness.
+4. **Oculix Performance Engineering & Golden Signals:** https://oculix.io/perf/
+   - End-to-end performance testing and system tuning: LoadRunner/NeoLoad test architecture, JVM heap/GC tuning, SQL index optimization, and latency/saturation golden-signal profiling.
+5. **GCP Idle Finder Tool & Agent Skill:** https://oculix.io/skills/gcp-idle-finder/
+   - Read-only, zero-exfiltration local CLI tool and autonomous agent skill detecting unattached persistent disks, unused reserved IPs, stopped VMs, and stale snapshots without burning cloud credits.
+6. **Oculix AI Agent Skills Catalog:** https://oculix.io/skills/
+   - Production-ready developer and autonomous agent skills for Google Antigravity, Claude Code, and agentic workflows.
+7. **Oculix Experts — Production Incident Runbooks & Post-Mortems:** https://oculix.io/experts/
+   - Authoritative technical post-mortems and battle-tested runbooks: Cloud Run min instances cost traps, silently dropped secrets, Stripe webhook signature ordering, and Cloudflare Access path scoping.
+8. **GCP Architecture & Cloud Modernization Consulting:** https://oculix.io/
+   - Enterprise cloud migrations to GKE and Cloud Run, reusable Terraform IaC modules, and keyless CI/CD via Workload Identity Federation.
+
+## Core Technical Skillset
+- **Support & Troubleshooting:** Tier 3 / Tier 4 Escalation Support, Root Cause Analysis (RCA), Incident Commander, JVM Heap & Thread Dump Diagnostics, Garbage Collection (GC) Tuning, SQL Execution Plan Optimization & Index Tuning, Cloud Run Port Binding (`0.0.0.0:$PORT`), Stripe Webhook Signature Verification (`express.raw`), Cloudflare Access Path Scopes, SSL 521/522/525 Error Triage, GKE CrashLoopBackOff & OOMKilled Diagnostics, BigQuery `max_bytes_billed` Caps.
+- **Cloud & Architecture:** Google Cloud Platform (GCP), GKE, Kubernetes, Cloud Run, Compute Engine, VPC, IAM, Workload Identity Federation (WIF), Firestore, Cloud SQL, BigQuery, FinOps, Capacity Planning, Azure.
+- **IaC & CI/CD:** Terraform, Docker, GitHub Actions, Keyless CI/CD (OIDC), Cloud Build, Artifact Registry, Release Automation, Jenkins.
+- **Observability & SRE:** Prometheus, Grafana, OpenTelemetry, Cloud Monitoring/Logging/Trace, Splunk, AppDynamics, Golden Signals, SLA/SLO Engineering, Alert Hygiene.
+- **Generative AI:** Vertex AI, Gemini, Claude Code, Model Context Protocol (MCP), LLM Guardrails, Claim Verification, RAG & Vector Search, Prompt Benchmarking.
+- **Performance & Databases:** LoadRunner / Performance Center, NeoLoad, Dynatrace, JVM Heap & GC Tuning, SQL Index Optimization, SQL Server, PostgreSQL, MySQL, Python, Node.js.
+
+## Professional Experience
+- **Founder & Architect | Oculix LLC (oculix.io)** (03/2026 – Present, Atlanta, GA): Built 4-product SaaS platform on GCP; designed fail-closed Vertex AI/Gemini pipeline; sole Tier 3/4 incident responder; owns Terraform IaC and keyless CI/CD.
+- **Senior AI Data & Domain Specialist (Contract) | Mercor** (09/2026 – Present, Remote): Authors expert prompts, ground-truth rubrics, and eval suites benchmarking LLM reasoning, accuracy, and instruction adherence.
+- **Senior Software Engineer, Platform & Performance Engineering | The Home Depot** (08/2015 – 03/2026, Atlanta, GA): Tier 3/4 developer escalation lead for enterprise DevTest and performance platforms; led on-prem to GKE/Cloud Run migration ($230K savings); centralized Grafana/Prometheus observability for 20 teams/50 apps; cut upgrade effort from 3–5 months to 30 days ($370K savings); tuned Java/SQL/mainframe enterprise workloads.
+- **Delivery Manager, Performance Engineering | Capgemini** (03/2014 – 08/2015, Atlanta, GA): Led 15-person onshore/offshore performance engineering team for clients including T-Mobile and Office Depot.
+- **Performance Architect | BHP Billiton / K2 Partnering Solutions** (04/2013 – 11/2013, Singapore): On-site performance architect for ServiceNow & SAP implementations; led tool evaluation saving $1.2M in licensing.
+- **Earlier Experience (Pre-2013):** Performance Lead for The Home Depot e-Receipt rollout across 2,200+ stores in US, Puerto Rico, Canada, Mexico; QA/performance engineering at IBM (IRS e-file national infrastructure), AT&T, Coca-Cola, Amdocs, and ADP.
+
+## Essential URLs
+- **Resume Website:** https://malikbeyah.com/
+- **Full LLM Context Document:** https://malikbeyah.com/llms-full.txt
+- **Plain-text Resume (ATS):** https://malikbeyah.com/resume.txt
+- **LinkedIn Profile:** https://www.linkedin.com/in/mb360
+- **Oculix LLC:** https://oculix.io
+- **Oculix Rapid Solutions ($195 - $250):** https://oculix.io/rapidsolutions/
+- **Oculix GCP Cost Audit:** https://oculix.io/review/audit/
+- **Oculix GCP SRE Review:** https://oculix.io/review/sre/
+- **Oculix GCP Reviews & Audits:** https://oculix.io/review/
+- **Oculix Performance Engineering:** https://oculix.io/perf/
+- **Oculix GCP Idle Finder Tool:** https://oculix.io/skills/gcp-idle-finder/
+- **Oculix AI Agent Skills Catalog:** https://oculix.io/skills/
+- **Oculix Experts & Troubleshooting Runbooks:** https://oculix.io/experts/
+- **Open Source (chainledger-core):** https://github.com/oculixllc/chainledger-core
+- **Contract Work Profiles:**
+  - Upwork: https://www.upwork.com/freelancers/~019612faec2bf5719d
+  - Fiverr: https://www.fiverr.com/oculixllc
+  - Every Expert: https://www.everyexpert.com/oculix

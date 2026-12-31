@@ -1,15 +1,28 @@
 MALIK BEYAH
-Google Cloud Professional Cloud Architect | GCP | Terraform | Kubernetes | Observability | GenAI on Vertex AI
+Google Cloud Solutions Architect · Cloud Support & SRE Lead · GenAI on Vertex AI
 Atlanta, GA (Remote) | malikbeyah@gmail.com | +1 470-666-4343 | linkedin.com/in/mb360 | oculix.io | oculix.io/experts | github.com/oculixllc/chainledger-core
 Product pages: oculix.io/docs/docpatch | oculix.io/docs/propdesc | oculix.io/docs/nodecache | oculix.io/docs/chainledger
 Product sites and blogs: nodecache.dev | chainledgerai.io | docpatch.dev | propdescai.io
 
 SUMMARY
 - Google Cloud Professional Cloud Architect specializing in cloud architecture, observability, performance engineering, and FinOps.
+- Tier 3/Tier 4 Technical Support & Escalation Lead with deep root cause analysis (RCA) expertise: JVM heap dump & garbage collection (GC) tuning, thread dump diagnostics, SQL query index optimization, Cloud Run container port binding (0.0.0.0:$PORT), Stripe webhook signature verification (express.raw), and Cloudflare Access application path scoping.
 - Led the migration of an enterprise DevTest platform to GKE and Cloud Run ($230K license and resource cost reduction); architected Grafana/Prometheus observability for 20 teams and 50 applications; delivered a further $370K resource cost reduction through upgrade automation.
 - Founder of Oculix LLC: architect and operator of a 4-product AI-native SaaS platform on GCP with a fail-closed GenAI pipeline on Vertex AI/Gemini; Claude Code is the primary development tool under direct architectural control.
+- Availability: Remote full-time employment, contract, and fractional cloud architecture, SRE, and Tier 3/4 platform support. Direct contracts, Upwork, Fiverr, Every Expert.
+
+CONSULTING & PRODUCTIZED SERVICES (OCULIX LLC)
+- Oculix Rapid Solutions — Emergency Cloud Run & Webhook Repair ($195 fixed fee): Same-day emergency fixes for Cloud Run port binding (0.0.0.0:$PORT), container startup crashes, Stripe webhook signature failures (express.raw), and Cloudflare SSL/Access errors, plus $250 AI automations. (oculix.io/rapidsolutions)
+- GCP Cost Audit & Architecture Review ($900 Founding / $2,450 Standard): Fixed-fee FinOps and architectural audit with guaranteed zero data exfiltration, targeting unattached disks, idle static IPs, Cloud Run over-provisioning, and BigQuery cost caps. (oculix.io/review/audit)
+- GCP SRE & Production Reliability Review: Single-pane Grafana/Prometheus observability, golden signals, SLO error budgeting, and incident readiness. (oculix.io/review/sre | Hub: oculix.io/review)
+- Oculix Performance Engineering & Golden Signals: LoadRunner/NeoLoad testing, JVM heap/GC tuning, SQL query execution plans, and latency/saturation profiling. (oculix.io/perf)
+- GCP Idle Finder CLI Tool & Agent Skill: Read-only, zero-exfiltration cost waste triage tool detecting unattached disks, unused reserved IPs, stopped VMs, and stale snapshots without burning credits. (oculix.io/skills/gcp-idle-finder | Catalog: oculix.io/skills)
+- Oculix Experts Production Incident Runbooks: Authoritative post-mortems and guides solving Cloud Run min-instances cost traps, dropped secrets, and webhook signature ordering. (oculix.io/experts)
+- Google Cloud Architecture & Modernization: GKE, Cloud Run, Terraform IaC, Keyless CI/CD, Multi-tenant Isolation. (oculix.io)
+- Fractional Cloud Architect & Tier 3/4 Escalation Retainer: Strategic architecture leadership and senior support escalation. (Direct, Upwork, Fiverr, Every Expert)
 
 CORE SKILLS
+Support & Troubleshooting: Tier 3 / Tier 4 Escalation Support, Root Cause Analysis (RCA), Incident Commander, JVM Heap & Thread Dump Diagnostics, GC Tuning, SQL Execution Plan Optimization & Index Tuning, Cloud Run Port Binding (0.0.0.0:$PORT), Stripe Webhook Signature Verification (express.raw), Cloudflare Access Path Scopes, SSL 521/522/525 Error Triage, GKE CrashLoopBackOff & OOMKilled Diagnostics, BigQuery max_bytes_billed Caps
 Cloud & Architecture: GCP, GKE, Kubernetes, Cloud Run, Compute Engine, VPC, IAM, Workload Identity Federation, Firestore, Cloud SQL, BigQuery, Cloud Governance, FinOps, Capacity Planning, Azure
 IaC & CI/CD: Terraform, Docker, GitHub Actions, Jenkins Blue Ocean, Cloud Build, Artifact Registry, Keyless CI/CD, Release Automation
 Observability: Prometheus, Grafana, Cloud Monitoring/Logging/Trace, Splunk, AppDynamics, Golden Signals, SLA/SLO, Incident Response, Root Cause Analysis
@@ -20,18 +33,19 @@ EXPERIENCE
 Founder & Architect | Oculix LLC (oculix.io) | Atlanta, GA | 03/2026 - Present
 - Architected and built a 4-product AI-native SaaS platform on GCP end-to-end from shared, reusable components; Claude Code is the primary development tool under my own architectural direction.
 - Designed a production GenAI pipeline on Vertex AI/Gemini with deterministic and model-based claim verification, bounded retries, and a fail-closed design that blocks unverified claims from publishing.
-- Own Terraform IaC, keyless CI/CD, and Cloud Monitoring alerting as shared components across all four products; sole incident responder, resolving production incidents same day.
+- Own Terraform IaC, keyless CI/CD, and Cloud Monitoring alerting as shared components across all four products; sole Tier 3/4 incident responder, resolving production incidents same day.
+- Delivers productized Cloud Run emergency repairs, FinOps cost audits, SRE reliability reviews, and performance engineering.
 
 Senior AI Data & Domain Specialist (Contract) | Mercor | Remote | 09/2026 - Present
 - Authored expert-level prompts, ground-truth solutions, and rubrics to benchmark LLMs on accuracy, reasoning depth, and instruction adherence; audited outputs for edge cases and hallucinations under strict data privacy requirements.
 
 Senior Software Engineer, Platform & Performance Engineering | The Home Depot | Atlanta, GA | 08/2015 - 03/2026
+- Served as Tier 3/Tier 4 developer escalation lead and co-owner for the enterprise DevTest and performance platforms; provided production-grade support, incident triage, and availability governance for 20+ engineering teams verifying software for 2,200+ corporate stores and hd.com.
 - Led migration planning for DevTest from on-premises to GCP (GKE, Cloud Run) and took ownership of the GKE cluster post-migration; implemented namespace-based tenant isolation for capacity management and security, reducing license and resource cost by $230K.
 - Architected centralized single-pane-of-glass observability (Grafana, Prometheus) for leadership: 20 teams and 50 applications at launch, with a path to enterprise scope.
 - Cut NeoLoad upgrade effort from 3-5 months and 5-8 resources to 30 days with 1 onsite and 1 offshore resource (as needed), reducing resource cost by $370K: app-store self-service for client upgrades and automated upgrades across 200 VMs.
-- Co-owned, with the staff engineer, the DevTest and NeoLoad platforms and their availability, plus LoadRunner support; used by enterprise teams to verify software for all corporate stores and hd.com.
-- Co-led platform services for performance tooling: 200 VMware load generators, IAM/LDAP access governance, firewall change requests, storage, and database driver upgrades.
-- Root cause analysis on Java, SQL Server, and mainframe workloads; tuned JVM heap/GC, thread pools, and SQL indexes using LoadRunner, AppDynamics, Dynatrace, and SiteScope.
+- Co-led platform support services for infrastructure tooling: 200 VMware load generators, IAM/LDAP access governance, firewall change requests, storage, and database driver upgrades.
+- Led deep Root Cause Analysis (RCA) on Java, SQL Server, and mainframe workloads; resolved complex production bottlenecks by tuning JVM heap/GC pause times, analyzing thread dumps, and optimizing SQL execution plans and indexes using LoadRunner, AppDynamics, Dynatrace, and SiteScope.
 
 Delivery Manager, Performance Engineering | Capgemini | Atlanta, GA | 03/2014 - 08/2015
 - Led a 15-person onshore/offshore team delivering performance testing, engineering, and tuning for APIs, web services, and UI for clients including T-Mobile and Office Depot, in 2-week sprints.
