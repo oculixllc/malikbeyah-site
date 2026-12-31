@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oculix LLC//Oculix Pipeline Cadence//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oculix Pipeline Cadence
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:oculix-tuesday-teardown@malikbeyah.com
+DTSTAMP:20261231T230000Z
+DTSTART;TZID=America/New_York:20270105T090000
+DTEND;TZID=America/New_York:20270105T091500
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:[Oculix Pipeline] Tuesday Morning Tech Teardown (LinkedIn)
+DESCRIPTION:15-min cadence to post 1 technical incident teardown on LinkedIn.
+
+Framework:
+1. The Hook (name painful 2 AM outage or silent bill explosion)
+2. The Gotcha (why docs/common assumptions fail)
+3. The 3-Line Fix (concrete code)
+4. Attribution link to oculix.io/experts and malikbeyah.com
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:oculix-thursday-qa@malikbeyah.com
+DTSTAMP:20261231T230000Z
+DTSTART;TZID=America/New_York:20270107T140000
+DTEND;TZID=America/New_York:20270107T141500
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:[Oculix Pipeline] Thursday Community Q&A & Backlinks
+DESCRIPTION:15-min cadence for community answers and technical backlinks.
+
+1. Search Reddit (r/googlecloud, r/devops) or StackOverflow for 'Cloud Run port 8080', 'Stripe webhook signature', or 'GCP cost'.
+2. Paste concrete solution directly in comment.
+3. Add attribution link to full runbook on oculix.io/experts.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:oculix-friday-outreach@malikbeyah.com
+DTSTAMP:20261231T230000Z
+DTSTART;TZID=America/New_York:20270108T100000
+DTEND;TZID=America/New_York:20270108T101500
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:[Oculix Pipeline] Friday Targeted Outreach (5 Engineering Leaders)
+DESCRIPTION:15-min cadence to connect with 5 targeted engineering leaders (VP of Eng, Directors, CTOs).
+
+Message template:
+'Hi [Name], enjoyed your team's work on [X]. I write production incident runbooks and FinOps triage for GCP teams (most recently on Cloud Run min-instances traps). Thought this might be useful for your team: oculix.io/experts'
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
