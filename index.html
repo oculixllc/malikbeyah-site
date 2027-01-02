@@ -1698,7 +1698,7 @@ document.addEventListener('click', function(e) {
 
 /* Telemetry Controller: Dual Dispatch to GA4 + admin.oculix.io */
 var OCULIX_TELEMETRY = {
-  endpoint: 'https://admin.oculix.io/api/telemetry/events',
+  endpoint: 'https://oculix.io/oculix-usage-events',
   clientId: localStorage.getItem('oculix_client_id') || (function() {
     var id = 'ocx_' + Math.random().toString(36).substring(2, 11) + Date.now().toString(36);
     try { localStorage.setItem('oculix_client_id', id); } catch(e) {}
@@ -1708,19 +1708,23 @@ var OCULIX_TELEMETRY = {
 
   dispatch: function(eventName, payload) {
     payload = payload || {};
+    var eventId = 'evt_' + Math.random().toString(36).substring(2, 11) + Date.now().toString(36);
+    var dimensions = {};
+    if (payload.referrer_group) dimensions.referrer_group = payload.referrer_group;
+    if (payload.search_engine) dimensions.search_engine = payload.search_engine;
+    if (payload.action) dimensions.action = payload.action;
+    if (payload.channel) dimensions.action = payload.channel;
+    if (payload.format) dimensions.action = payload.format;
+    if (payload.target) dimensions.target = String(payload.target).substring(0, 64).replace(/[^A-Za-z0-9._:/-]/g, '');
+    dimensions.device_class = (window.matchMedia && window.matchMedia('(max-width:700px)').matches) ? 'mobile' : 'desktop';
+
     var eventData = {
-      event: eventName,
+      event_id: eventId,
       product: 'resume',
-      surface: 'resume_site',
-      source: 'malikbeyah.com',
-      client_id: this.clientId,
+      event_type: eventName,
+      visitor_id: this.clientId,
       session_id: this.sessionId,
-      timestamp: new Date().toISOString(),
-      url: window.location.href,
-      path: window.location.pathname,
-      search: window.location.search,
-      referrer: document.referrer || '',
-      payload: payload
+      dimensions: dimensions
     };
 
     // 1. Google Analytics 4 Event Dispatch
@@ -1734,7 +1738,7 @@ var OCULIX_TELEMETRY = {
       } catch (err) {}
     }
 
-    // 2. admin.oculix.io Centralized Telemetry Dispatch
+    // 2. admin.oculix.io Centralized Ingestion Dispatch
     try {
       var jsonString = JSON.stringify(eventData);
       if (navigator.sendBeacon) {
@@ -1758,36 +1762,49 @@ function detectSearchDiscovery() {
   var params = new URLSearchParams(window.location.search);
   var utmMedium = (params.get('utm_medium') || '').toLowerCase();
   var utmSource = (params.get('utm_source') || '').toLowerCase();
-  var engine = null;
+  var engineLabel = null;
+  var engineSlug = null;
   var query = params.get('q') || params.get('query') || params.get('utm_term') || '';
 
   if (ref.indexOf('google.') !== -1 || utmSource === 'google') {
-    engine = 'Google Search';
+    engineLabel = 'Google Search';
+    engineSlug = 'google';
   } else if (ref.indexOf('bing.com') !== -1 || utmSource === 'bing') {
-    engine = 'Bing Search';
+    engineLabel = 'Bing Search';
+    engineSlug = 'bing';
   } else if (ref.indexOf('duckduckgo.com') !== -1 || utmSource === 'duckduckgo') {
-    engine = 'DuckDuckGo';
+    engineLabel = 'DuckDuckGo';
+    engineSlug = 'duckduckgo';
   } else if (ref.indexOf('search.yahoo.com') !== -1 || utmSource === 'yahoo') {
-    engine = 'Yahoo Search';
+    engineLabel = 'Yahoo Search';
+    engineSlug = 'yahoo';
   } else if (ref.indexOf('ecosia.org') !== -1) {
-    engine = 'Ecosia';
+    engineLabel = 'Ecosia';
+    engineSlug = 'ecosia';
   } else if (ref.indexOf('perplexity.ai') !== -1 || utmSource === 'perplexity') {
-    engine = 'Perplexity AI';
+    engineLabel = 'Perplexity AI';
+    engineSlug = 'perplexity';
   } else if (ref.indexOf('chatgpt.com') !== -1 || ref.indexOf('openai.com') !== -1 || utmSource === 'chatgpt') {
-    engine = 'ChatGPT / SearchGPT';
+    engineLabel = 'ChatGPT / SearchGPT';
+    engineSlug = 'chatgpt';
   } else if (ref.indexOf('claude.ai') !== -1 || utmSource === 'claude') {
-    engine = 'Claude AI';
+    engineLabel = 'Claude AI';
+    engineSlug = 'claude';
   } else if (ref.indexOf('gemini.google.com') !== -1) {
-    engine = 'Gemini AI';
+    engineLabel = 'Gemini AI';
+    engineSlug = 'gemini';
   } else if (ref.indexOf('yandex.') !== -1 || ref.indexOf('baidu.') !== -1) {
-    engine = 'Yandex/Baidu';
+    engineLabel = 'Yandex/Baidu';
+    engineSlug = 'yandex';
   } else if (utmMedium === 'organic' || utmMedium === 'search') {
-    engine = utmSource ? utmSource + ' (Organic Search)' : 'Organic Search';
+    engineLabel = utmSource ? utmSource + ' (Organic Search)' : 'Organic Search';
+    engineSlug = utmSource ? utmSource.replace(/[^a-z0-9_-]/g, '') : 'organic';
   }
 
   return {
-    isSearch: !!engine,
-    engine: engine || 'Direct / Non-search',
+    isSearch: !!engineSlug,
+    engine: engineLabel || 'Direct / Non-search',
+    engineSlug: engineSlug || 'direct',
     query: query || '(not provided by engine)',
     referrer: document.referrer || '(direct)'
   };
@@ -1803,13 +1820,17 @@ window.addEventListener('DOMContentLoaded', function() {
     referrer: searchMeta.referrer,
     search: window.location.search || '(none)',
     is_search_discovery: searchMeta.isSearch,
-    search_engine: searchMeta.engine
+    search_engine: searchMeta.engineSlug,
+    referrer_group: searchMeta.engineSlug,
+    engine_label: searchMeta.engine
   });
 
   // 2. Explicitly notify admin.oculix.io & GA4 whenever the resume is found via search
   if (searchMeta.isSearch) {
     OCULIX_TELEMETRY.dispatch('resume_found_by_search', {
-      search_engine: searchMeta.engine,
+      search_engine: searchMeta.engineSlug,
+      referrer_group: searchMeta.engineSlug,
+      engine_label: searchMeta.engine,
       search_query: searchMeta.query,
       referrer: searchMeta.referrer,
       landing_path: window.location.pathname,
@@ -1832,7 +1853,7 @@ document.addEventListener('click', function(e) {
   } else if (href.includes('github.com')) {
     OCULIX_TELEMETRY.dispatch('outbound_click', { channel: 'github', target: href });
   } else if (href.includes('oculix.io')) {
-    OCULIX_TELEMETRY.dispatch('outbound_oculix', { service: a.textContent.trim(), target: href });
+    OCULIX_TELEMETRY.dispatch('outbound_click', { channel: 'oculix', service: a.textContent.trim(), target: href });
   }
 });
 </script>
