@@ -1710,6 +1710,8 @@ var OCULIX_TELEMETRY = {
     payload = payload || {};
     var eventData = {
       event: eventName,
+      product: 'resume',
+      surface: 'resume_site',
       source: 'malikbeyah.com',
       client_id: this.clientId,
       session_id: this.sessionId,
@@ -1750,13 +1752,70 @@ var OCULIX_TELEMETRY = {
   }
 };
 
-// Dispatch initial page view with referrer & search query metadata
+// Detect organic search and AI search engine referrals
+function detectSearchDiscovery() {
+  var ref = (document.referrer || '').toLowerCase();
+  var params = new URLSearchParams(window.location.search);
+  var utmMedium = (params.get('utm_medium') || '').toLowerCase();
+  var utmSource = (params.get('utm_source') || '').toLowerCase();
+  var engine = null;
+  var query = params.get('q') || params.get('query') || params.get('utm_term') || '';
+
+  if (ref.indexOf('google.') !== -1 || utmSource === 'google') {
+    engine = 'Google Search';
+  } else if (ref.indexOf('bing.com') !== -1 || utmSource === 'bing') {
+    engine = 'Bing Search';
+  } else if (ref.indexOf('duckduckgo.com') !== -1 || utmSource === 'duckduckgo') {
+    engine = 'DuckDuckGo';
+  } else if (ref.indexOf('search.yahoo.com') !== -1 || utmSource === 'yahoo') {
+    engine = 'Yahoo Search';
+  } else if (ref.indexOf('ecosia.org') !== -1) {
+    engine = 'Ecosia';
+  } else if (ref.indexOf('perplexity.ai') !== -1 || utmSource === 'perplexity') {
+    engine = 'Perplexity AI';
+  } else if (ref.indexOf('chatgpt.com') !== -1 || ref.indexOf('openai.com') !== -1 || utmSource === 'chatgpt') {
+    engine = 'ChatGPT / SearchGPT';
+  } else if (ref.indexOf('claude.ai') !== -1 || utmSource === 'claude') {
+    engine = 'Claude AI';
+  } else if (ref.indexOf('gemini.google.com') !== -1) {
+    engine = 'Gemini AI';
+  } else if (ref.indexOf('yandex.') !== -1 || ref.indexOf('baidu.') !== -1) {
+    engine = 'Yandex/Baidu';
+  } else if (utmMedium === 'organic' || utmMedium === 'search') {
+    engine = utmSource ? utmSource + ' (Organic Search)' : 'Organic Search';
+  }
+
+  return {
+    isSearch: !!engine,
+    engine: engine || 'Direct / Non-search',
+    query: query || '(not provided by engine)',
+    referrer: document.referrer || '(direct)'
+  };
+}
+
+// Dispatch initial page view & explicit search discovery event
 window.addEventListener('DOMContentLoaded', function() {
+  var searchMeta = detectSearchDiscovery();
+
+  // 1. Log page view with search discovery attribution
   OCULIX_TELEMETRY.dispatch('page_view', {
     title: document.title,
-    referrer: document.referrer || '(direct)',
-    search: window.location.search || '(none)'
+    referrer: searchMeta.referrer,
+    search: window.location.search || '(none)',
+    is_search_discovery: searchMeta.isSearch,
+    search_engine: searchMeta.engine
   });
+
+  // 2. Explicitly notify admin.oculix.io & GA4 whenever the resume is found via search
+  if (searchMeta.isSearch) {
+    OCULIX_TELEMETRY.dispatch('resume_found_by_search', {
+      search_engine: searchMeta.engine,
+      search_query: searchMeta.query,
+      referrer: searchMeta.referrer,
+      landing_path: window.location.pathname,
+      timestamp: new Date().toISOString()
+    });
+  }
 });
 
 // Outbound and Contact Link Click Tracker
