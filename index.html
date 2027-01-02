@@ -39,6 +39,18 @@
 <meta name="twitter:description" content="GCP, Terraform, Kubernetes, SRE, Observability, FinOps, Root Cause Analysis, GenAI on Vertex AI. Atlanta, GA (remote, worldwide). Full-time, tech support &amp; fractional consulting.">
 <meta name="twitter:image" content="https://malikbeyah.com/og-image.png">
 
+<!-- Google tag (gtag.js) - Google Analytics 4 (Property: oculix-project-mgt | Stream: Malik Beyah Resume) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RLK9YVD7TD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-RLK9YVD7TD', {
+    page_title: document.title,
+    page_location: window.location.href
+  });
+</script>
+
 <!-- Zero-FOUC Theme Initialization (Oculix Standard) -->
 <script>
   (function() {
@@ -1645,10 +1657,16 @@ document.addEventListener('click', function(e) {
   var act = b.getAttribute('data-act');
 
   if (act === 'pdf') {
+    if (typeof OCULIX_TELEMETRY !== 'undefined') {
+      OCULIX_TELEMETRY.dispatch('download_pdf', { format: 'ats_pdf' });
+    }
     window.print();
   }
 
   if (act === 'txt') {
+    if (typeof OCULIX_TELEMETRY !== 'undefined') {
+      OCULIX_TELEMETRY.dispatch('copy_plain_text', { format: 'plain_text' });
+    }
     var orig = b.innerHTML;
     fetch('resume.txt')
       .then(function(r) { return r.text(); })
@@ -1675,6 +1693,87 @@ document.addEventListener('click', function(e) {
       .catch(function() {
         window.open('resume.txt', '_blank');
       });
+  }
+});
+
+/* Telemetry Controller: Dual Dispatch to GA4 + admin.oculix.io */
+var OCULIX_TELEMETRY = {
+  endpoint: 'https://admin.oculix.io/api/telemetry/events',
+  clientId: localStorage.getItem('oculix_client_id') || (function() {
+    var id = 'ocx_' + Math.random().toString(36).substring(2, 11) + Date.now().toString(36);
+    try { localStorage.setItem('oculix_client_id', id); } catch(e) {}
+    return id;
+  })(),
+  sessionId: 'sess_' + Math.random().toString(36).substring(2, 9) + Date.now().toString(36),
+
+  dispatch: function(eventName, payload) {
+    payload = payload || {};
+    var eventData = {
+      event: eventName,
+      source: 'malikbeyah.com',
+      client_id: this.clientId,
+      session_id: this.sessionId,
+      timestamp: new Date().toISOString(),
+      url: window.location.href,
+      path: window.location.pathname,
+      search: window.location.search,
+      referrer: document.referrer || '',
+      payload: payload
+    };
+
+    // 1. Google Analytics 4 Event Dispatch
+    if (typeof gtag === 'function') {
+      try {
+        gtag('event', eventName, {
+          event_category: 'resume_site',
+          event_label: payload.label || payload.target || payload.service || '',
+          ...payload
+        });
+      } catch (err) {}
+    }
+
+    // 2. admin.oculix.io Centralized Telemetry Dispatch
+    try {
+      var jsonString = JSON.stringify(eventData);
+      if (navigator.sendBeacon) {
+        var blob = new Blob([jsonString], { type: 'application/json' });
+        navigator.sendBeacon(this.endpoint, blob);
+      } else {
+        fetch(this.endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: jsonString,
+          keepalive: true
+        }).catch(function() {});
+      }
+    } catch (err) {}
+  }
+};
+
+// Dispatch initial page view with referrer & search query metadata
+window.addEventListener('DOMContentLoaded', function() {
+  OCULIX_TELEMETRY.dispatch('page_view', {
+    title: document.title,
+    referrer: document.referrer || '(direct)',
+    search: window.location.search || '(none)'
+  });
+});
+
+// Outbound and Contact Link Click Tracker
+document.addEventListener('click', function(e) {
+  var a = e.target.closest('a');
+  if (!a || !a.href) return;
+  var href = a.href;
+  if (href.startsWith('mailto:')) {
+    OCULIX_TELEMETRY.dispatch('contact_click', { channel: 'email', target: href });
+  } else if (href.startsWith('tel:')) {
+    OCULIX_TELEMETRY.dispatch('contact_click', { channel: 'phone', target: href });
+  } else if (href.includes('linkedin.com')) {
+    OCULIX_TELEMETRY.dispatch('outbound_click', { channel: 'linkedin', target: href });
+  } else if (href.includes('github.com')) {
+    OCULIX_TELEMETRY.dispatch('outbound_click', { channel: 'github', target: href });
+  } else if (href.includes('oculix.io')) {
+    OCULIX_TELEMETRY.dispatch('outbound_oculix', { service: a.textContent.trim(), target: href });
   }
 });
 </script>
