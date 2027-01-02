@@ -1,4 +1,4 @@
-# Malik Beyah — Google Cloud Solutions Architect, SRE & Tier 3/4 Cloud Support Lead
+# Malik Beyah — Google Cloud Solutions Architect, Performance & Observability Architect, SRE & Tier 3/4 Cloud Support Lead
 
 > Google Cloud Professional Cloud Architect based in Atlanta, GA (remote worldwide). Specializes in Google Cloud Platform (GCP), Terraform infrastructure as code, Kubernetes (GKE), Cloud Run, enterprise observability (Grafana/Prometheus/OpenTelemetry), Tier 3/Tier 4 developer escalation support, FinOps cost reduction, and fail-closed GenAI pipelines on Vertex AI/Gemini. Founder of Oculix LLC (oculix.io).
 
@@ -60,7 +60,7 @@
 ## Professional Experience
 - **Founder & Architect | Oculix LLC (oculix.io)** (03/2026 – Present, Atlanta, GA): Built 4-product SaaS platform on GCP; designed fail-closed Vertex AI/Gemini pipeline; sole Tier 3/4 incident responder; owns Terraform IaC and keyless CI/CD.
 - **Senior AI Data & Domain Specialist (Contract) | Mercor** (09/2026 – Present, Remote): Authors expert prompts, ground-truth rubrics, and eval suites benchmarking LLM reasoning, accuracy, and instruction adherence.
-- **Senior Software Engineer, Platform & Performance Engineering | The Home Depot** (08/2015 – 03/2026, Atlanta, GA): Tier 3/4 developer escalation lead for enterprise DevTest and performance platforms; led on-prem to GKE/Cloud Run migration ($230K savings); centralized Grafana/Prometheus observability for 20 teams/50 apps; cut upgrade effort from 3–5 months to 30 days ($370K savings); tuned Java/SQL/mainframe enterprise workloads.
+- **Senior Software Engineer, Platform & Performance Engineering | The Home Depot** (08/2015 – 03/2026, Atlanta, GA): Tier 3/4 developer escalation lead for enterprise DevTest and performance platforms; co-led initial on-prem to GKE/Cloud Run migration ($230K savings); centralized Grafana/Prometheus observability for 20 teams/50 apps; cut upgrade effort from 3–5 months to 30 days ($370K savings); tuned Java/SQL/mainframe enterprise workloads.
 - **Delivery Manager, Performance Engineering | Capgemini** (03/2014 – 08/2015, Atlanta, GA): Led 15-person onshore/offshore performance engineering team for clients including T-Mobile and Office Depot.
 - **Performance Architect | BHP Billiton / K2 Partnering Solutions** (04/2013 – 11/2013, Singapore): On-site performance architect for ServiceNow & SAP implementations; led tool evaluation saving $1.2M in licensing.
 - **Earlier Experience (Pre-2013):** Performance Lead for The Home Depot e-Receipt rollout across 2,200+ stores in US, Puerto Rico, Canada, Mexico; QA/performance engineering at IBM (IRS e-file national infrastructure), AT&T, Coca-Cola, Amdocs, and ADP.

@@ -1,5 +1,5 @@
 MALIK BEYAH
-Google Cloud Solutions Architect · Cloud Support & SRE Lead · GenAI on Vertex AI
+Google Cloud Solutions Architect · Performance & Observability Architect · Cloud Support & SRE Lead · GenAI on Vertex AI
 Atlanta, GA (Remote) | malikbeyah@gmail.com | +1 470-666-4343 | linkedin.com/in/mb360 | oculix.io | oculix.io/experts | github.com/oculixllc/chainledger-core
 Product pages: oculix.io/docs/docpatch | oculix.io/docs/propdesc | oculix.io/docs/nodecache | oculix.io/docs/chainledger
 Product sites and blogs: nodecache.dev | chainledgerai.io | docpatch.dev | propdescai.io
@@ -7,7 +7,7 @@ Product sites and blogs: nodecache.dev | chainledgerai.io | docpatch.dev | propd
 SUMMARY
 - Google Cloud Professional Cloud Architect specializing in cloud architecture, observability, performance engineering, and FinOps.
 - Tier 3/Tier 4 Technical Support & Escalation Lead with deep root cause analysis (RCA) expertise: JVM heap dump & garbage collection (GC) tuning, thread dump diagnostics, SQL query index optimization, Cloud Run container port binding (0.0.0.0:$PORT), Stripe webhook signature verification (express.raw), and Cloudflare Access application path scoping.
-- Led the migration of an enterprise DevTest platform to GKE and Cloud Run ($230K license and resource cost reduction); architected Grafana/Prometheus observability for 20 teams and 50 applications; delivered a further $370K resource cost reduction through upgrade automation.
+- Co-led initial migration planning of an enterprise DevTest platform to GKE and Cloud Run ($230K license and resource cost reduction); architected Grafana/Prometheus observability for 20 teams and 50 applications; delivered a further $370K resource cost reduction through upgrade automation.
 - Founder of Oculix LLC: architect and operator of a 4-product AI-native SaaS platform on GCP with a fail-closed GenAI pipeline on Vertex AI/Gemini; Claude Code is the primary development tool under direct architectural control.
 - Availability: Remote full-time employment, contract, and fractional cloud architecture, SRE, and Tier 3/4 platform support. Direct contracts, Upwork, Fiverr, Every Expert.
 
@@ -41,7 +41,7 @@ Senior AI Data & Domain Specialist (Contract) | Mercor | Remote | 09/2026 - Pres
 
 Senior Software Engineer, Platform & Performance Engineering | The Home Depot | Atlanta, GA | 08/2015 - 03/2026
 - Served as Tier 3/Tier 4 developer escalation lead and co-owner for the enterprise DevTest and performance platforms; provided production-grade support, incident triage, and availability governance for 20+ engineering teams verifying software for 2,200+ corporate stores and hd.com.
-- Led migration planning for DevTest from on-premises to GCP (GKE, Cloud Run) and took ownership of the GKE cluster post-migration; implemented namespace-based tenant isolation for capacity management and security, reducing license and resource cost by $230K.
+- Co-led initial migration planning for DevTest from on-premises to GCP (GKE, Cloud Run) and took ownership of the GKE cluster post-migration; implemented namespace-based tenant isolation for capacity management and security, reducing license and resource cost by $230K.
 - Architected centralized single-pane-of-glass observability (Grafana, Prometheus) for leadership: 20 teams and 50 applications at launch, with a path to enterprise scope.
 - Cut NeoLoad upgrade effort from 3-5 months and 5-8 resources to 30 days with 1 onsite and 1 offshore resource (as needed), reducing resource cost by $370K: app-store self-service for client upgrades and automated upgrades across 200 VMs.
 - Co-led platform support services for infrastructure tooling: 200 VMware load generators, IAM/LDAP access governance, firewall change requests, storage, and database driver upgrades.

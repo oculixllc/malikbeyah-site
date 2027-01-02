@@ -7,7 +7,7 @@
 ## 1. Professional Overview & Contact Information
 
 - **Full Name:** Malik Beyah
-- **Professional Title:** Google Cloud Solutions Architect | SRE & Cloud Support Lead | Founder
+- **Professional Title:** Google Cloud Solutions Architect | Performance & Observability Architect | SRE & Cloud Support Lead | Founder
 - **Location:** Atlanta, Georgia, United States
 - **Work Mode:** Remote (Worldwide capability, experienced operating across US, Asian, and European time zones)
 - **Email:** malikbeyah@gmail.com
@@ -55,7 +55,7 @@
 
 ## 3. Quantified Career Impact
 
-- **$230K Annualized Cloud & License Savings:** At The Home Depot, led the on-premises to GCP migration of the DevTest platform to GKE and Cloud Run. Implemented namespace tenant isolation to optimize cluster bin-packing and security.
+- **$230K Annualized Cloud & License Savings:** At The Home Depot, co-led initial on-premises to GCP migration planning of the DevTest platform to GKE and Cloud Run. Implemented namespace tenant isolation to optimize cluster bin-packing and security.
 - **$370K Resource Cost Reduction:** Re-architected NeoLoad performance testing platform maintenance. Automated upgrades across 200 VMs and instituted self-service client deployments, reducing upgrade cycle times from 3–5 months requiring 5–8 engineers down to 30 days with 1 onsite and 1 offshore engineer.
 - **Centralized Single-Pane Observability for 50 Applications:** Built Grafana/Prometheus observability infrastructure supporting 20 engineering teams at launch, establishing uniform golden-signal alerting and executive health dashboards.
 - **$1.2M Software License Savings:** As on-site Performance Architect in Singapore for BHP Billiton, led tool benchmark evaluation across HP Performance Center, NeoLoad, and SilkPerformer, consolidating enterprise performance testing platforms.
@@ -154,7 +154,7 @@ Malik Beyah operates **Oculix LLC** (https://oculix.io), delivering specialized,
 ### Senior Software Engineer, Platform & Performance Engineering | The Home Depot
 **Atlanta, GA | August 2015 – March 2026**
 - Served as Tier 3 / Tier 4 developer escalation lead and co-owner for the enterprise DevTest and performance platforms; provided production-grade support, incident triage, and availability governance for 20+ engineering teams verifying software for 2,200+ corporate stores and hd.com.
-- Led architecture and migration planning for enterprise DevTest platform from on-premises data center to Google Cloud (GKE, Cloud Run).
+- Co-led initial architecture and migration planning for enterprise DevTest platform from on-premises data center to Google Cloud (GKE, Cloud Run).
 - Implemented GKE namespace-based tenant isolation, cutting licensing and hardware resource consumption by $230,000 annually.
 - Architected enterprise Prometheus and Grafana centralized monitoring solution, onboarding 20 engineering teams and 50 business-critical services.
 - Automated platform upgrade lifecycle across 200 VMware-hosted load generators and thousands of client workstations, cutting upgrade turnaround from 5 months to 30 days and saving $370,000 in operational overhead.
